@@ -1,0 +1,42 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.main{
+    width: max-content;
+    margin: auto;
+}
+
+.main h1{
+    color:blueviolet;
+    text-align: center;
+
+}
+
+.main input{
+    margin-top: 40px ;
+}
+
+.main button{
+    width: max-content;
+    margin: auto;
+    display: block;
+    padding: 20px;
+    padding-left: 15px;
+    padding-right: 15px;
+    background-color: rgb(5, 91, 172);
+    color: white;
+    font-weight: bolder;
+    border: none;
+    border-radius: 8px;
+}
+
+.main button:hover{
+    background-color: brown;
+    cursor: pointer;
+}
+
+.main button:active{
+    transform: translate(0, 2px);
+}
